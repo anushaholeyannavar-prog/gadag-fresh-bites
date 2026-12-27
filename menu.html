@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Gadag Fresh Bites</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="sticky top-0 z-50 bg-[#2D3F0E]/95 backdrop-blur-md border-b border-[#6E9424]/40 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-full bg-white p-1.5 border-2 border-[#F89818] overflow-hidden shadow-md transition-transform group-hover:rotate-6">
+          <img src="assets/logo.png" alt="Gadag Fresh Bites Logo" class="w-full h-full object-contain">
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-xl text-white block leading-tight">Gadag Fresh Bites</span>
+          <span class="text-[11px] font-semibold uppercase tracking-widest text-[#F89818] block">Fresh • Crispy • Daily</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-[#EFF5E3]">
+        <a href="index.html" class="nav-link py-1">Home</a>
+        <a href="menu.html" class="nav-link active py-1">Menu</a>
+        <a href="brand-guidelines.html" class="nav-link py-1">Brand Guide</a>
+        <a href="contact.html" class="nav-link py-1">Contact</a>
+        <a href="contact.html" class="btn-cta text-white font-bold px-5 py-2.5 rounded-full shadow-md">Order Now</a>
+      </nav>
+      <button type="button" id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden text-white p-2 rounded-lg hover:bg-[#466117]">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-[#24330B] border-t border-[#6E9424]/30 px-4 py-4 space-y-2">
+      <a href="index.html" class="block px-4 py-2 rounded-lg text-white font-semibold hover:bg-[#466117]">Home</a>
+      <a href="menu.html" class="block px-4 py-2 rounded-lg text-white font-semibold hover:bg-[#466117]">Menu</a>
+      <a href="brand-guidelines.html" class="block px-4 py-2 rounded-lg text-white font-semibold hover:bg-[#466117]">Brand Guide</a>
+      <a href="contact.html" class="block px-4 py-2 rounded-lg text-white font-semibold hover:bg-[#466117]">Contact</a>
+    </div>
+  </header>
+  <div class="bg-[#F89818] text-[#2D3F0E] py-2 overflow-hidden">
+    <div class="ticker-track text-xs sm:text-sm font-extrabold uppercase tracking-wider gap-10">
+      <span>★ Made Fresh Every Day</span><span>• Crispy Golden Samosas</span><span>• Spiced Masala Fries</span><span>• Crunchy Chaat Bites</span><span>• Vevikanada Nagar</span><span>• Call: 8277174251</span>
+      <span>★ Made Fresh Every Day</span><span>• Crispy Golden Samosas</span><span>• Spiced Masala Fries</span><span>• Crunchy Chaat Bites</span><span>• Vevikanada Nagar</span><span>• Call: 8277174251</span>
+    </div>
+  </div>
+  <main class="flex-1">
+<div class="bg-[#2D3F0E] text-white py-14 px-4 text-center">
+  <h1 class="font-display text-4xl sm:text-5xl font-extrabold">Our Signature Menu</h1>
+  <p class="text-[#EFF5E3] mt-2">Filter our crispy classics, loaded chaats, and spiced sides.</p>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+  <div class="flex flex-wrap justify-center gap-3 mb-10">
+    <button type="button" data-filter="all" class="filter-btn px-5 py-2 rounded-full text-sm font-bold bg-[#2D3F0E] text-white shadow">All Items</button>
+    <button type="button" data-filter="classics" class="filter-btn px-5 py-2 rounded-full text-sm font-bold bg-white text-[#2D3F0E] border border-[#CBD8B4]">Crispy Classics</button>
+    <button type="button" data-filter="chaat" class="filter-btn px-5 py-2 rounded-full text-sm font-bold bg-white text-[#2D3F0E] border border-[#CBD8B4]">Chaat Specials</button>
+    <button type="button" data-filter="sides" class="filter-btn px-5 py-2 rounded-full text-sm font-bold bg-white text-[#2D3F0E] border border-[#CBD8B4]">Fries &amp; Sides</button>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+<article data-category="classics" class="hover-card bg-white rounded-2xl overflow-hidden border border-[#CBD8B4] flex flex-col">
+  <div class="relative h-52 overflow-hidden bg-[#2D3F0E]">
+    <img src="assets/plated-snacks.png" alt="Golden Crispy Samosas" class="card-img w-full h-full object-cover">
+    <span class="absolute top-3 left-3 bg-[#F89818] text-[#2D3F0E] text-xs font-extrabold px-3 py-1 rounded-full shadow">Bestseller</span>
+  </div>
+  <div class="p-5 flex-1 flex flex-col">
+    <h3 class="font-display font-bold text-lg text-[#2D3F0E] mb-1.5">Golden Crispy Samosas</h3>
+    <p class="text-sm text-gray-600 flex-1">Flaky, golden pastry pockets stuffed with spiced savory fillings and served steaming hot.</p>
+    <a href="contact.html" class="mt-4 text-center py-2.5 rounded-xl bg-[#F1F5E8] hover:bg-[#2D3F0E] text-[#2D3F0E] hover:text-white font-bold text-sm transition">Enquire / Order This</a>
+  </div>
+</article>
+
+<article data-category="classics" class="hover-card bg-white rounded-2xl overflow-hidden border border-[#CBD8B4] flex flex-col">
+  <div class="relative h-52 overflow-hidden bg-[#2D3F0E]">
+    <img src="assets/food-spread.png" alt="Classic Crispy Kachori" class="card-img w-full h-full object-cover">
+    <span class="absolute top-3 left-3 bg-[#F89818] text-[#2D3F0E] text-xs font-extrabold px-3 py-1 rounded-full shadow">Made Daily</span>
+  </div>
+  <div class="p-5 flex-1 flex flex-col">
+    <h3 class="font-display font-bold text-lg text-[#2D3F0E] mb-1.5">Classic Crispy Kachori</h3>
+    <p class="text-sm text-gray-600 flex-1">Crisp, round golden shells bursting with warm spiced flavor — perfect with fresh chutney.</p>
+    <a href="contact.html" class="mt-4 text-center py-2.5 rounded-xl bg-[#F1F5E8] hover:bg-[#2D3F0E] text-[#2D3F0E] hover:text-white font-bold text-sm transition">Enquire / Order This</a>
+  </div>
+</article>
+
+<article data-category="classics" class="hover-card bg-white rounded-2xl overflow-hidden border border-[#CBD8B4] flex flex-col">
+  <div class="relative h-52 overflow-hidden bg-[#2D3F0E]">
+    <img src="assets/plated-snacks.png" alt="Crunchy Herb Pakodas" class="card-img w-full h-full object-cover">
+    <span class="absolute top-3 left-3 bg-[#F89818] text-[#2D3F0E] text-xs font-extrabold px-3 py-1 rounded-full shadow">Hot & Crispy</span>
+  </div>
+  <div class="p-5 flex-1 flex flex-col">
+    <h3 class="font-display font-bold text-lg text-[#2D3F0E] mb-1.5">Crunchy Herb Pakodas</h3>
+    <p class="text-sm text-gray-600 flex-1">Golden bite-sized fritters loaded with fresh herbs and aromatic spice blends.</p>
+    <a href="contact.html" class="mt-4 text-center py-2.5 rounded-xl bg-[#F1F5E8] hover:bg-[#2D3F0E] text-[#2D3F0E] hover:text-white font-bold text-sm transition">Enquire / Order This</a>
+  </div>
+</article>
+
+<article data-category="chaat" class="hover-card bg-white rounded-2xl overflow-hidden border border-[#CBD8B4] flex flex-col">
+  <div class="relative h-52 overflow-hidden bg-[#2D3F0E]">
+    <img src="assets/plated-snacks.png" alt="Loaded Fresh Chaat Bites" class="card-img w-full h-full object-cover">
+    <span class="absolute top-3 left-3 bg-[#F89818] text-[#2D3F0E] text-xs font-extrabold px-3 py-1 rounded-full shadow">Fan Favorite</span>
+  </div>
+  <div class="p-5 flex-1 flex flex-col">
+    <h3 class="font-display font-bold text-lg text-[#2D3F0E] mb-1.5">Loaded Fresh Chaat Bites</h3>
+    <p class="text-sm text-gray-600 flex-1">Crispy base topped with cool yogurt, green mint chutney, tangy red sauce, sev, and pomegranate.</p>
+    <a href="contact.html" class="mt-4 text-center py-2.5 rounded-xl bg-[#F1F5E8] hover:bg-[#2D3F0E] text-[#2D3F0E] hover:text-white font-bold text-sm transition">Enquire / Order This</a>
+  </div>
+</article>
+
+<article data-category="chaat" class="hover-card bg-white rounded-2xl overflow-hidden border border-[#CBD8B4] flex flex-col">
+  <div class="relative h-52 overflow-hidden bg-[#2D3F0E]">
+    <img src="assets/food-spread.png" alt="Gadag Fresh Party Spread" class="card-img w-full h-full object-cover">
+    <span class="absolute top-3 left-3 bg-[#F89818] text-[#2D3F0E] text-xs font-extrabold px-3 py-1 rounded-full shadow">Shareable</span>
+  </div>
+  <div class="p-5 flex-1 flex flex-col">
+    <h3 class="font-display font-bold text-lg text-[#2D3F0E] mb-1.5">Gadag Fresh Party Spread</h3>
+    <p class="text-sm text-gray-600 flex-1">A vibrant combo platter bringing samosas, chaat bites, pakodas, fries, and chutneys together.</p>
+    <a href="contact.html" class="mt-4 text-center py-2.5 rounded-xl bg-[#F1F5E8] hover:bg-[#2D3F0E] text-[#2D3F0E] hover:text-white font-bold text-sm transition">Enquire / Order This</a>
+  </div>
+</article>
+
+<article data-category="sides" class="hover-card bg-white rounded-2xl overflow-hidden border border-[#CBD8B4] flex flex-col">
+  <div class="relative h-52 overflow-hidden bg-[#2D3F0E]">
+    <img src="assets/food-spread.png" alt="Spiced Masala Fries" class="card-img w-full h-full object-cover">
+    <span class="absolute top-3 left-3 bg-[#F89818] text-[#2D3F0E] text-xs font-extrabold px-3 py-1 rounded-full shadow">Trending</span>
+  </div>
+  <div class="p-5 flex-1 flex flex-col">
+    <h3 class="font-display font-bold text-lg text-[#2D3F0E] mb-1.5">Spiced Masala Fries</h3>
+    <p class="text-sm text-gray-600 flex-1">Crisp golden fries tossed with bold masala seasoning and fresh cilantro garnish.</p>
+    <a href="contact.html" class="mt-4 text-center py-2.5 rounded-xl bg-[#F1F5E8] hover:bg-[#2D3F0E] text-[#2D3F0E] hover:text-white font-bold text-sm transition">Enquire / Order This</a>
+  </div>
+</article></div>
+</div>
+</main>
+  <footer class="bg-[#2D3F0E] text-[#EFF5E3] border-t-4 border-[#F89818] mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-white p-1 overflow-hidden"><img src="assets/logo.png" alt="Logo" class="w-full h-full object-contain"></div>
+        <div>
+          <p class="font-display font-bold text-white">Gadag Fresh Bites</p>
+          <p class="text-xs text-[#DCE5C8]">Vevikanada Nagar • 8277174251 • anu020708@gamil.com</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-5 text-xs font-semibold">
+        <a href="index.html" class="hover:text-[#F89818]">Home</a>
+        <a href="menu.html" class="hover:text-[#F89818]">Menu</a>
+        <a href="brand-guidelines.html" class="hover:text-[#F89818]">Brand Guide</a>
+        <a href="contact.html" class="hover:text-[#F89818]">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <div id="toast" class="fixed bottom-6 right-6 z-50 pointer-events-none opacity-0 translate-y-4 bg-[#2D3F0E] text-white border-2 border-[#F89818] px-5 py-3 rounded-2xl shadow-2xl text-sm font-semibold"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
